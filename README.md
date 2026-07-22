@@ -20,5 +20,11 @@ Currently looking for a Junior Backend Developer position.
 ## Contacts
 
 LinkedIn
+```bash 
+asdasdasd
+```
 
 Email
+```bash
+alikhan.syrlybay@hmail.com
+```
